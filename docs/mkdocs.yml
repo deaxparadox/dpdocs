@@ -1,0 +1,8 @@
+site_name: Docs
+nav:
+  - Machine Learning: machine-learning/index.md
+  - Python: python/index.md
+
+watch:
+  - . 
+use_directory_urls: true

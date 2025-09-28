@@ -1,0 +1,6 @@
+mkdocs==1.6.1
+Django==5.2.6
+djangorestframework==3.16.1
+channels==4.3.1
+daphne==4.2.1
+mkdocs-material==9.6.20
